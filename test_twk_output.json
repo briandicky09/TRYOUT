@@ -1,0 +1,402 @@
+[
+  {
+    "category": "TWK",
+    "subcategory": "Nasionalisme (Ekonomi & Daya Saing)",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Seorang pejabat di Kementerian Perdagangan menghadapi tekanan akibat lonjakan barang impor murah yang mengancam keberlangsungan industri tekstil dalam negeri. Di sisi lain, pembatasan impor secara sepihak berpotensi melanggar komitmen Organisasi Perdagangan Dunia (WTO). Pejabat tersebut kemudian merumuskan kebijakan insentif restrukturisasi mesin bagi UMKM lokal serta mengampanyekan sertifikasi standar mutu nasional. Sikap pejabat tersebut mencerminkan wujud nasionalisme modern yang berorientasi pada...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perlindungan industri dalam negeri melalui penguatan daya saing dan kemandirian bangsa secara terukur"
+      },
+      {
+        "id": "B",
+        "text": "Penerapan proteksionisme ekstrem untuk menutup akses pasar internasional bagi produk luar negeri"
+      },
+      {
+        "id": "C",
+        "text": "Sikap kompromistis yang membiarkan produk lokal kalah bersaing demi mematuhi aturan internasional"
+      },
+      {
+        "id": "D",
+        "text": "Penolakan terhadap kesepakatan dagang internasional untuk melindungi kepentingan produsen domestik"
+      },
+      {
+        "id": "E",
+        "text": "Upaya membatasi kuota impor secara sepihak tanpa memperhitungkan dampak hubungan diplomatik"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Nasionalisme modern di era globalisasi tidak diwujudkan melalui isolasi atau proteksionisme buta, melainkan melalui penguatan daya saing nasional, kemandirian ekonomi, dan kualitas produk dalam negeri tanpa melanggar hukum internasional.",
+    "competency": "Nasionalisme",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "Integritas / Antikorupsi",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Pak Arya menduduki posisi sebagai Pejabat Pembuat Komitmen (PPK) pada suatu instansi pemerintah. Dalam proses pengadaan barang dan jasa, salah satu vendor yang mengajukan penawaran adalah perusahaan milik rekan karibnya saat kuliah. Meskipun perusahaan tersebut bereputasi baik dan menawarkan harga yang bersaing, Pak Arya memilih mengundurkan diri dari posisi tim penilai teknis proyek tersebut. Tindakan Pak Arya menggambarkan wujud integritas tinggi berupa...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kesadaran untuk menghindari benturan kepentingan (conflict of interest) demi menjaga obyektivitas birokrasi"
+      },
+      {
+        "id": "B",
+        "text": "Tindakan mengorbankan hubungan personal demi reputasi pribadi di mata publik"
+      },
+      {
+        "id": "C",
+        "text": "Upaya menghindar dari tanggung jawab pekerjaan karena rasa takut akan sanksi hukum"
+      },
+      {
+        "id": "D",
+        "text": "Penolakan atas kerja sama dengan pihak swasta yang memiliki ikatan emosional"
+      },
+      {
+        "id": "E",
+        "text": "Sikap tidak percaya pada keahlian kawan sendiri dalam menjalankan proyek negara"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Integritas ASN mewajibkan penghindaran benturan kepentingan (conflict of interest). Mengundurkan diri dari proses penilaian ketika terdapat ikatan emosional/kekeluargaan adalah tindakan proaktif untuk menjamin transparansi, obyektivitas, dan keadilan.",
+    "competency": "Integritas",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "Bela Negara (Nirmiliter)",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Menjelang pelaksanaan Pemilihan Kepala Daerah (Pilkada), beredar narasi propaganda berbasis hoaks dan ujaran kebencian di media sosial yang berpotensi memecah belah masyarakat. Seorang pemuda yang berprofesi sebagai kreator konten memutuskan untuk memproduksi konten edukatif berbasis data, independen, dan mengajak masyarakat berpikir kritis tanpa menyerang kubu mana pun. Tindakan pemuda tersebut merupakan bentuk Bela Negara dalam aspek...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghadapi ancaman nirmiliter dimensi sosial-budaya dan informasi guna menjaga keutuhan bangsa"
+      },
+      {
+        "id": "B",
+        "text": "Pelaksanaan kewajiban pertahanan fisik darurat dalam menghadapi ancaman dari luar"
+      },
+      {
+        "id": "C",
+        "text": "Bentuk partisipasi politik praktis dalam mendukung kelancaran agenda pemilu"
+      },
+      {
+        "id": "D",
+        "text": "Penggunaan hak kebebasan berpendapat yang dilindungi oleh undang-undang"
+      },
+      {
+        "id": "E",
+        "text": "Upaya menggantikan peran lembaga pengawas pemilu dalam menyaring informasi"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Ancaman di era modern tidak hanya bersifat militer tetapi juga nirmiliter (seperti disinformasi dan konflik ideologis/sosial). Membentengi ketahanan informasi dan persatuan bangsa melalui literasi digital merupakan wujud nyata keikutsertaan warga negara dalam Bela Negara.",
+    "competency": "Bela Negara",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "Pancasila (Sistem Nilai)",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Dalam rencana pembangunan kawasan industri nasional yang melintasi pemukiman warga, Pemerintah Daerah tidak sekadar memberikan ganti rugi finansial secara sepihak. Pemerintah mengundang perwakilan warga untuk berdialog, mendengarkan kekhawatiran terkait dampak lingkungan, serta merumuskan program relokasi inklusif yang menyediakan tempat tinggal layak dan jaminan mata pencaharian pengganti. Pendekatan ini mencerminkan integrasi pengamalan Pancasila, yaitu...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Musyawarah mufakat (Sila ke-4) yang bermuara pada perwujudan keadilan sosial (Sila ke-5)"
+      },
+      {
+        "id": "B",
+        "text": "Pencegahan konflik keagamaan (Sila ke-1) demi menjaga persatuan nasional (Sila ke-3)"
+      },
+      {
+        "id": "C",
+        "text": "Pengakuan hak asasi manusia (Sila ke-2) tanpa perlu mempertimbangkan kepatuhan hukum (Sila ke-5)"
+      },
+      {
+        "id": "D",
+        "text": "Pengutamaan kepentingan nasional (Sila ke-3) di atas keberadaan warga lokal (Sila ke-2)"
+      },
+      {
+        "id": "E",
+        "text": "Penerapan kewajiban negara (Sila ke-5) tanpa memedulikan aspirasi masyarakat (Sila ke-4)"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Dialog inklusif dan perumusan kesepakatan bersama merupakan pengejawantahan nilai Sila ke-4 (demokrasi deliberatif/musyawarah), sedangkan penyediaan relokasi layak dan keberlanjutan hidup warga mewujudkan keadilan sosial (Sila ke-5).",
+    "competency": "Pancasila",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "UUD 1945 (Harmonisasi Hak & Kewajiban)",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Pada situasi kedaruratan kesehatan masyarakat, pemerintah menetapkan kebijakan pembatasan mobilitas warga dan penutupan sementara tempat keramaian. Kebijakan ini membatasi kebebasan bergerak dan berkumpul warga negara. Ditinjau dari prinsip hukum ketatanegaraan berdasarkan UUD NRI Tahun 1945, pembatasan hak tersebut konstitusional karena...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hak kebebasan bergerak dapat dibatasi oleh undang-undang demi menjamin pengakuan atas hak orang lain serta ketertiban umum (Pasal 28J ayat 2)"
+      },
+      {
+        "id": "B",
+        "text": "Pemerintah memiliki kewenangan mutlak untuk mencabut Hak Asasi Manusia kapan saja saat diperlukan"
+      },
+      {
+        "id": "C",
+        "text": "Hak kebebasan berkumpul bukan merupakan hak asasi manusia yang dilindungi dalam pasal-pasal konstitusi"
+      },
+      {
+        "id": "D",
+        "text": "Keadaan darurat secara otomatis menghapuskan seluruh hierarki hukum dan hak-hak warga negara"
+      },
+      {
+        "id": "E",
+        "text": "Masyarakat wajib menyerahkan seluruh hak individu tanpa syarat kepada penguasa negara"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Berdasarkan Pasal 28J ayat (2) UUD 1945, dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak orang lain dan untuk memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai agama, keamanan, dan ketertiban umum.",
+    "competency": "UUD 1945",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "NKRI & Bhinneka Tunggal Ika",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Sebuah satuan kerja instansi pemerintah pusat menugaskan tim lintas instansi yang terdiri dari berbagai latar belakang etnis, agama, dan budaya untuk menjalankan program pemberdayaan di wilayah terpencil. Terjadi perbedaan gaya komunikasi yang memicu gesekan kerja. Ketua tim memilih merumuskan kesepakatan tata kelola kerja yang transparan, menghargai kebiasaan lokal, dan mengadakan sesi evaluasi mingguan secara terbuka. Langkah pimpinan tim tersebut menguatkan Bhinneka Tunggal Ika melalui...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pengelolaan keberagaman sebagai modal sosial melalui komunikasi inklusif dan kesetaraan peran"
+      },
+      {
+        "id": "B",
+        "text": "Penyeragaman kebudayaan anggota agar selaras dengan norma kebudayaan mayoritas dalam tim"
+      },
+      {
+        "id": "C",
+        "text": "Pembagian tugas pekerjaan yang dipisahkan berdasarkan kesamaan latar belakang etnis"
+      },
+      {
+        "id": "D",
+        "text": "Penerapan aturan disiplin kaku tanpa mempertimbangkan konteks adaptasi antaranggota"
+      },
+      {
+        "id": "E",
+        "text": "Pengabaian latar belakang budaya demi mempercepat penyelesaian target administratif"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Bhinneka Tunggal Ika dalam lingkungan kerja diwujudkan bukan dengan penyeragaman atau segregasi (pemisahan), melainkan dengan mengelola perbedaan sebagai kekuatan bersama melalui wadah inklusif, saling menghormati, dan transparan.",
+    "competency": "NKRI & Bhinneka Tunggal Ika",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "Bahasa Indonesia (Penalaran Kebahasaan & PUEBI)",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Perhatikan paragraf dalam draf laporan resmi berikut:\n\n\"Pemerintah daerah harus segera *mengoptimalkan* potensi pariwisata lokal. *Disamping* itu, sarana dan prasarana penunjang juga perlu diperbaiki agar wisatawan merasa nyaman. Oleh karena itu, *koordinasi antar instansi* menjadi kunci utama suksesnya program ini.\"\n\nAnalisis kebahasaan yang paling tepat terkait kesalahan ejaan/penulisan kata pada kalimat di atas adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kata 'Disamping' harus ditulis 'Di samping' karena menunjukkan tempat/posisi, dan 'antar instansi' harus ditulis 'antarinstansi' karena 'antar-' merupakan bentuk terikat"
+      },
+      {
+        "id": "B",
+        "text": "Kata 'mengoptimalkan' seharusnya diubah menjadi 'mengoptimalisasi' dan 'pariwisata' diserap menjadi 'pari wisata'"
+      },
+      {
+        "id": "C",
+        "text": "Penulisan 'antar instansi' sudah benar, tetapi frasa 'Oleh karena itu' tidak boleh diikuti oleh tanda baca koma"
+      },
+      {
+        "id": "D",
+        "text": "Kata 'potensi' harus diganti dengan 'potensial' dan 'Disamping' ditulis serangkai karena kata hubung"
+      },
+      {
+        "id": "E",
+        "text": "Tidak terdapat kesalahan penggunaan ejaan maupun tata kata dalam paragraf laporan tersebut"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Menurut Ejaan Bahasa Indonesia yang Disempurnakan (EYD/PUEBI): 1) Preposisi 'di' pada 'di samping' ditulis terpisah dari kata yang mengikutinya. 2) Bentuk terikat 'antar-' jika digabungkan dengan kata dasar/kategori kata benda harus ditulis serangkai menjadi 'antarinstansi'.",
+    "competency": "Bahasa Indonesia",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "Studi Kasus Kehidupan Bernegara",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Di era serba digital, masuknya arus budaya populer asing berpotensi mengikis minat generasi muda terhadap kesenian tradisional. Menanggapi hal tersebut, sekelompok seniman muda menciptakan inovasi dengan memadukan tarian Nusantara dan aransemen musik modern yang dikemas dalam platform media sosial. Inovasi ini memicu tren positif dan diminati jutaan anak muda hingga mancanegara. Fenomena ini menunjukkan ketahanan nasional pada aspek sosial-budaya berupa...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kemampuan adaptasi budaya lokal yang dinamis tanpa menghilangkan jati diri dan jati bangsa"
+      },
+      {
+        "id": "B",
+        "text": "Penolakan terhadap budaya asing demi menjaga kemurnian warisan leluhur secara utuh"
+      },
+      {
+        "id": "C",
+        "text": "Penggantian seluruh norma budaya tradisional dengan standar budaya populer global"
+      },
+      {
+        "id": "D",
+        "text": "Strategi komersialisasi kebudayaan semata untuk meningkatkan pendapatan devisa negara"
+      },
+      {
+        "id": "E",
+        "text": "Ketidakmampuan kebudayaan lokal bertahan tanpa bantuan tren dari budaya asing"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Ketahanan budaya nasional yang tangguh ditandai oleh ketahanan yang tidak tertutup (isolatif), melainkan dinamis dan adaptif. Kebudayaan lokal mampu memanfaatkan media modern untuk mengekspresikan nilai-nilai adiluhung bangsa sehingga tetap relevan dan berdaya saing.",
+    "competency": "Studi Kasus Kehidupan Bernegara",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "Implementasi Nilai Kebangsaan dalam Pekerjaan",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Ibu Lani adalah seorang ASN di garis depan pelayanan publik instansi kependudukan. Suatu hari, datang seorang penyandang disabilitas sensorik yang kesulitan memahami prosedur pembuatan dokumen. Meski antrean sedang padat, Ibu Lani dengan tenang membimbing warga tersebut, menyediakan sarana aksesibel, dan memandu proses hingga selesai tanpa mengurangi kualitas layanan bagi antrean lainnya. Sikap Ibu Lani mengimplementasikan nilai kebangsaan...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pelayanan publik yang inklusif, berkeadilan sosial, dan menghormati hak kesetaraan warga negara"
+      },
+      {
+        "id": "B",
+        "text": "Penyelesaian tugas harian berorientasi target demi penilaian kinerja individual berpredikat memuaskan"
+      },
+      {
+        "id": "C",
+        "text": "Kepatuhan kaku terhadap regulasi tanpa mempertimbangkan diskresi situasi di lapangan"
+      },
+      {
+        "id": "D",
+        "text": "Sikap mengutamakan kelompok rentan dengan mengabaikan hak pengguna layanan lainnya"
+      },
+      {
+        "id": "E",
+        "text": "Tindakan kasihan profesional yang dilakukan secara spontan demi kelancaran tugas harian"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "ASN adalah perekat bangsa dan pelayan publik. Memberikan pelayanan ramah dan aksesibel bagi kelompok rentan merupakan wujud pengamalan keadilan sosial (Sila ke-5) serta jaminan nondiskriminasi dalam bernegara.",
+    "competency": "Implementasi Nilai Kebangsaan",
+    "visualData": null
+  },
+  {
+    "category": "TWK",
+    "subcategory": "Penalaran Kontekstual (Etika Publik & Dilema Kebijakan)",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Seorang analis lingkungan hidup di instansi pemerintah menemukan indikasi bahwa sebuah perusahaan manufaktur besar melakukan pembuangan limbah melebihi ambang batas. Namun, perusahaan tersebut merupakan penyerap tenaga kerja lokal terbesar di wilayah tersebut. Atasan analis menyarankan agar laporan tersebut direvisi lunak demi menjaga kondusivitas iklim investasi daerah. Keputusan paling berintegritas yang sesuai prinsip tata kelola pemerintahan yang baik adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menyajikan data laporan secara faktual dan obyektif disertai rekomendasi opsi perbaikan teknis pengolahan limbah agar kelestarian lingkungan dan keberlanjutan usaha berjalan seimbang"
+      },
+      {
+        "id": "B",
+        "text": "Mengikuti arahan atasan sepenuhnya untuk merevisi laporan demi melindungi lapangan kerja masyarakat lokal"
+      },
+      {
+        "id": "C",
+        "text": "Mengorbankan izin operasional perusahaan secara mendadak tanpa memberikan masa tenggang perbaikan teknis"
+      },
+      {
+        "id": "D",
+        "text": "Bocorkan temuan hasil analisis ke media sosial secara anonim agar publik melakukan tekanan kepada instansi"
+      },
+      {
+        "id": "E",
+        "text": "Mengundurkan diri dari tim pengawas agar tidak terlibat dalam pengambilan keputusan yang berisiko tinggi"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Integritas ASN menuntut penyampaian data yang jujur dan obyektif (akuntabel). Solusi yang ditawarkan harus berdasar pada pembangunan berkelanjutan (sustainable development)—yaitu menjaga penegakan hukum lingkungan tanpa secara serampangan mematikan perekonomian, melainkan memberikan solusi perbaikan teknis.",
+    "competency": "Penalaran Kontekstual",
+    "visualData": null
+  }
+]

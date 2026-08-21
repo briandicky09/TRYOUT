@@ -1,0 +1,248 @@
+[
+  {
+    "category": "TIU",
+    "subcategory": "Silogisme Multi Premis",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Diketahui premis-premis berikut:\n1. Jika pegawai berprestasi, maka ia mendapatkan bonus atau kenaikan jabatan.\n2. Jika pegawai mendapatkan bonus, maka ia membeli rumah baru.\n3. Jika pegawai mendapatkan kenaikan jabatan, maka ia membeli mobil baru.\n4. Pegawai A berprestasi dan Pegawai A tidak membeli rumah baru.\n\nKesimpulan yang sah dan logis dari premis-premis di atas adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pegawai A membeli rumah baru dan mobil baru."
+      },
+      {
+        "id": "B",
+        "text": "Pegawai A tidak berprestasi dan tidak mendapat kenaikan jabatan."
+      },
+      {
+        "id": "C",
+        "text": "Pegawai A mendapatkan kenaikan jabatan dan membeli mobil baru."
+      },
+      {
+        "id": "D",
+        "text": "Pegawai A mendapatkan bonus tetapi tidak membeli mobil baru."
+      },
+      {
+        "id": "E",
+        "text": "Pegawai A tidak berprestasi dan tidak membeli mobil baru."
+      }
+    ],
+    "answer": "C",
+    "scores": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Simbolisasi logika:\n- P: Berprestasi\n- B: Mendapat bonus\n- K: Kenaikan jabatan\n- R: Membeli rumah baru\n- M: Membeli mobil baru\n\nPremis:\n1. P → (B ∨ K)\n2. B → R\n3. K → M\n4. P ∧ ~R\n\nAnalisis deduksi:\n- Dari Premis 4, kita tahu P adalah BENAR dan ~R adalah BENAR.\n- Kombinasi ~R dan Premis 2 (B → R) menggunakan Modus Tollens menghasilkan ~B (Pegawai A tidak mendapat bonus).\n- Karena P benar, maka dari Premis 1 (P → (B ∨ K)) diperoleh bahwa (B ∨ K) harus BENAR.\n- Diketahui ~B benar, maka dengan Silogisme Disjungtif dari (B ∨ K) dan ~B, disimpulkan K adalah BENAR (Pegawai A mendapat kenaikan jabatan).\n- Karena K benar, maka dari Premis 3 (K → M) diperoleh M adalah BENAR (Pegawai A membeli mobil baru).\n\nKesimpulan akhir: Pegawai A mendapatkan kenaikan jabatan (K) dan membeli mobil baru (M).",
+    "competency": "Verbal",
+    "visualData": null
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Silogisme Modus Tollens dan Kuantor",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Pahami fakta-fakta berikut:\n1. Semua siswa yang rajin belajar menyukai matematika.\n2. Semua siswa yang menyukai matematika pandai memecahkan masalah.\n3. Sebagian siswa yang pandai memecahkan masalah menyukai pelajaran fisika.\n4. Danu adalah siswa yang tidak pandai memecahkan masalah.\n\nKesimpulan yang tepat adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Danu menyukai fisika tetapi tidak menyukai matematika."
+      },
+      {
+        "id": "B",
+        "text": "Danu tidak menyukai matematika dan tidak rajin belajar."
+      },
+      {
+        "id": "C",
+        "text": "Danu rajin belajar tetapi tidak pandai memecahkan masalah."
+      },
+      {
+        "id": "D",
+        "text": "Danu menyukai matematika tetapi tidak menyukai fisika."
+      },
+      {
+        "id": "E",
+        "text": "Danu adalah siswa yang rajin belajar fisika."
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Simbolisasi logika:\n- R: Rajin belajar\n- M: Menyukai matematika\n- P: Pandai memecahkan masalah\n\nHubungan Implikasi:\n- Premis 1: R → M (Semua R adalah M)\n- Premis 2: M → P (Semua M adalah P)\n- Menggabungkan P1 dan P2: R → M → P (Semua siswa yang rajin belajar pasti pandai memecahkan masalah).\n\nFakta tentang Danu:\n- Premis 4: ~P (Danu TIDAK pandai memecahkan masalah).\n\nDeduksi logis murni:\n- Menggunakan Modus Tollens pada M → P dengan ~P: diperoleh ~M (Danu TIDAK menyukai matematika).\n- Menggunakan Modus Tollens pada R → M dengan ~M: diperoleh ~R (Danu TIDAK rajin belajar).\n\nKesimpulan pasti: Danu tidak menyukai matematika dan tidak rajin belajar.",
+    "competency": "Verbal",
+    "visualData": null
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Kalimat Sepola",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Kalimat mana yang memiliki pola tata bahasa (SPOK) yang persis sama dengan kalimat di bawah ini?\n\n\"Para peneliti menemukan fosil purba di gua terpencil kemarin sore.\"",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kakak membaca buku sejarah di perpustakaan tadi pagi."
+      },
+      {
+        "id": "B",
+        "text": "Kemarin sore ibu membeli buah-buahan segar di pasar tradisional."
+      },
+      {
+        "id": "C",
+        "text": "Petani menanam padi yang subur di sawah."
+      },
+      {
+        "id": "D",
+        "text": "Adik tertidur lelap di kamar depan sejak jam satu."
+      },
+      {
+        "id": "E",
+        "text": "Mahasiswa itu mempresentasikan makalahnya dengan sangat percaya diri."
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Analisis Pola Kalimat Acuan:\n- Para peneliti = Subjek (S)\n- menemukan = Predikat (P) [Verba aktif transitif]\n- fosil purba = Objek (O)\n- di gua terpencil = Keterangan Tempat (K1)\n- kemarin sore = Keterangan Waktu (K2)\n\nStruktur Soal: S - P - O - K(Tempat) - K(Waktu)\n\nAnalisis Opsi:\n- Opsi A: Kakak (S) + membaca (P) + buku sejarah (O) + di perpustakaan (K Tempat) + tadi pagi (K Waktu). -> S-P-O-K-K (SAMA PERSIS)\n- Opsi B: Kemarin sore (K Waktu) + ibu (S) + membeli (P) + buah-buahan segar (O) + di pasar tradisional (K Tempat). -> K-S-P-O-K\n- Opsi C: Petani (S) + menanam (P) + padi yang subur (O) + di sawah (K Tempat). -> S-P-O-K\n- Opsi D: Adik (S) + tertidur (P) + lelap (K Cara) + di kamar depan (K Tempat) + sejak jam satu (K Waktu). -> S-P-K-K-K\n- Opsi E: Mahasiswa itu (S) + mempresentasikan (P) + makalahnya (O) + dengan sangat percaya diri (K Cara). -> S-P-O-K",
+    "competency": "Verbal",
+    "visualData": null
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Kalimat Sepola",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Pilihlah kalimat yang memiliki pola gramatikal paling sesuai dengan kalimat berikut:\n\n\"Lantaran listrik padam, acara seminar nasional itu dihentikan oleh panitia.\"",
+    "options": [
+      {
+        "id": "A",
+        "text": "Akibat cuaca buruk, jadwal penerbangan tersebut ditunda oleh pihak maskapai."
+      },
+      {
+        "id": "B",
+        "text": "Polisi menangkap pencuri sepeda motor itu kemarin malam di perumahan."
+      },
+      {
+        "id": "C",
+        "text": "Sepeda motor baru itu dibeli oleh ayah minggu lalu di pameran."
+      },
+      {
+        "id": "D",
+        "text": "Ibu memasak nasi goreng yang lezat karena adik merasa lapar."
+      },
+      {
+        "id": "E",
+        "text": "Di laboratorium biologi, para mahasiswa melakukan eksperimen kimia."
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Analisis Pola Kalimat Utama:\n- Lantaran listrik padam = Keterangan Sebab (K_sebab)\n- acara seminar nasional itu = Subjek (S)\n- dihentikan = Predikat (P) [Verba pasif]\n- oleh panitia = Keterangan Pelaku / Pelengkap (K_pelaku)\n\nStruktur Soal: K(Sebab) - S - P(Pasif) - K(Pelaku)\n\nAnalisis Opsi:\n- Opsi A: Akibat cuaca buruk (K Sebab) + jadwal penerbangan tersebut (S) + ditunda (P Pasif) + oleh pihak maskapai (K Pelaku). -> MATCH SANGAT PRESISI!\n- Opsi B: Polisi (S) + menangkap (P Aktif) + pencuri sepeda motor itu (O) + kemarin malam (K Waktu) + di perumahan (K Tempat). -> S-P-O-K-K\n- Opsi C: Sepeda motor baru itu (S) + dibeli (P Pasif) + oleh ayah (K Pelaku) + minggu lalu (K Waktu) + di pameran (K Tempat). -> S-P-K-K-K\n- Opsi D: Ibu (S) + memasak (P Aktif) + nasi goreng yang lezat (O) + karena adik merasa lapar (K Sebab). -> S-P-O-K\n- Opsi E: Di laboratorium biologi (K Tempat) + para mahasiswa (S) + melakukan (P Aktif) + eksperimen kimia (O). -> K-S-P-O",
+    "competency": "Verbal",
+    "visualData": null
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Figural Transformasi Pola",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Perhatikan urutan pola gambar pada soal. Tentukan gambar ke-4 yang paling tepat untuk melanjutkan pola seri transformasi tersebut!",
+    "options": [
+      {
+        "id": "A",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"75\" r=\"8\" fill=\"#333\"/><polygon points=\"75,25 83,13 67,13\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "id": "B",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"25\" r=\"8\" fill=\"#333\"/><polygon points=\"75,75 83,63 67,63\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "id": "C",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"75\" r=\"8\" fill=\"#333\"/><polygon points=\"25,75 33,63 17,63\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "id": "D",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"25\" r=\"8\" fill=\"#333\"/><polygon points=\"25,25 33,13 17,13\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+      },
+      {
+        "id": "E",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"75\" r=\"8\" fill=\"#333\"/><polygon points=\"25,25 33,13 17,13\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Pola pergerakan elemen di dalam bujur sangkar:\n1. Lingkaran Hitam berpindah searah jarum jam (clockwise) di sudut-sudut bujur sangkar:\n   - Gambar 1: Kiri-Atas (Top-Left)\n   - Gambar 2: Kanan-Atas (Top-Right)\n   - Gambar 3: Kanan-Bawah (Bottom-Right)\n   - Gambar 4: Harus berada di Kiri-Bawah (Bottom-Left).\n\n2. Segitiga Putih berpindah searah jarum jam (clockwise) di sudut-sudut bujur sangkar:\n   - Gambar 1: Kanan-Bawah (Bottom-Right)\n   - Gambar 2: Kiri-Bawah (Bottom-Left)\n   - Gambar 3: Kiri-Atas (Top-Left)\n   - Gambar 4: Harus berada di Kanan-Atas (Top-Right).\n\nKombinasi gambar ke-4 yang tepat adalah Lingkaran Hitam di Kiri-Bawah dan Segitiga Putih di Kanan-Atas, yang sesuai dengan pilihan A.",
+    "competency": "Figural",
+    "visualData": {
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 300 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"25\" r=\"8\" fill=\"#333\"/><polygon points=\"75,75 83,63 67,63\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"95\" y1=\"50\" x2=\"105\" y2=\"50\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"110\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"25\" r=\"8\" fill=\"#333\"/><polygon points=\"125,75 133,63 117,63\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"195\" y1=\"50\" x2=\"205\" y2=\"50\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"210\" y=\"10\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"75\" r=\"8\" fill=\"#333\"/><polygon points=\"225,25 233,13 217,13\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    }
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Figural Analogi",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Pilihlah bentuk gambar yang tepat untuk melengkapi analogi figural berikut!",
+    "options": [
+      {
+        "id": "A",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"50,15 85,50 50,85 15,50\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"50,38 62,62 38,62\" fill=\"#333\"/></svg>"
+      },
+      {
+        "id": "B",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"50,38 62,62 38,62\" fill=\"#333\"/></svg>"
+      },
+      {
+        "id": "C",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"15\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"50,38 62,62 38,62\" fill=\"#333\"/></svg>"
+      },
+      {
+        "id": "D",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"50,15 85,50 50,85 15,50\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#333\"/></svg>"
+      },
+      {
+        "id": "E",
+        "text": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"50,15 85,85 15,85\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"38\" y=\"45\" width=\"24\" height=\"24\" fill=\"#333\"/></svg>"
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Analisis Pola Analogi Gambar:\n- Pasangan 1 (Gambar 1 ke Gambar 2):\n  - Gambar 1: Lingkaran transparan di luar, Persegi hitam di dalam.\n  - Gambar 2: Persegi transparan di luar, Lingkaran hitam di dalam.\n  - Aturan Hubungan: Bentuk di luar dan di dalam bertukar posisi, serta isian warna bertukar (bentuk luar menjadi bergaris tepi, bentuk dalam menjadi hitam padat).\n\n- Pasangan 2 (Gambar 3 ke Gambar 4):\n  - Gambar 3: Segitiga transparan di luar, Belah ketupat hitam di dalam.\n  - Gambar 4 (Hasil): Belah ketupat transparan di luar, Segitiga hitam di dalam.\n\nPilihan A menampilkan belah ketupat/layang-layang di luar dan segitiga hitam padat di dalam, yang memenuhi aturan analogi ini secara tepat.",
+    "competency": "Figural",
+    "visualData": {
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 320 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"35\" y=\"35\" width=\"30\" height=\"30\" fill=\"#333\"/><line x1=\"95\" y1=\"50\" x2=\"115\" y2=\"50\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"125\" y=\"15\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"50\" r=\"15\" fill=\"#333\"/><line x1=\"205\" y1=\"40\" x2=\"205\" y2=\"60\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"60\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"270,15 305,85 235,85\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"270,40 280,50 270,60 260,50\" fill=\"#333\"/></svg>"
+    }
+  }
+]

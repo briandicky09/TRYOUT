@@ -1,0 +1,602 @@
+[
+  {
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Saat Anda bertugas di loket pelayanan publik, sistem server utama tiba-tiba mengalami gangguan teknis (down) sehingga proses verifikasi dokumen terhenti. Antrean warga sudah sangat panjang dan beberapa warga mulai tampak emosional dan menyampaikan protes keras. Sikap yang paling tepat Anda lakukan adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keluar dari loket, menyapa warga dengan ramah, menyampaikan permohonan maaf dan penjelasan transparan terkait gangguan teknis, serta menyediakan solusi layanan manual/sistem antrean terintegrasi sementara."
+      },
+      {
+        "id": "B",
+        "text": "Membuat pengumuman resmi terkait gangguan sistem melalui pengeras suara dan meminta warga menunggu dengan sabar hingga tim IT selesai memperbaiki server."
+      },
+      {
+        "id": "C",
+        "text": "Berkoordinasi dengan rekan kerja untuk membagikan air minum dan tempat duduk tambahan agar suasana antrean tetap kondusif."
+      },
+      {
+        "id": "D",
+        "text": "Melaporkan kejadian emosional warga kepada atasan dan memanggil petugas keamanan untuk menertibkan warga yang protes."
+      },
+      {
+        "id": "E",
+        "text": "Menutup sementara kaca loket pelayanan dan berfokus membantu tim IT agar perbaikan server bisa diselesaikan lebih cepat."
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi A (Skor 5) menunjukkan kepekaan pelayanan publik yang sangat tinggi dengan bersikap komunikatif, empati, transparan, serta memberikan solusi konkret/manual untuk menjaga kenyamanan masyarakat. Opsi B (Skor 4) cukup baik namun kurang interaktif. Opsi C (Skor 3) fokus pada kenyamanan fisik tapi belum menuntaskan keresahan terkait layanan. Opsi D (Skor 2) cenderung melempar tanggung jawab. Opsi E (Skor 1) mencerminkan kepedulian yang rendah terhadap pengguna layanan.",
+    "competency": "Pelayanan Publik",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Seorang warga lansia datang ke kantor Anda untuk mengurus perizinan usaha. Beliau kesulitan menggunakan fasilitas pendaftaran mandiri berbasis aplikasi digital yang diterapkan di kantor Anda, sementara antrean warga lain di belakangnya cukup panjang. Tindakan Anda adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengambil alih ponsel/perangkat lansia tersebut dan mengisikan seluruh formulir digital di loket utama dengan cepat agar antrean berjalan lancar."
+      },
+      {
+        "id": "B",
+        "text": "Mengarahkan dan meminta bantuan petugas piket customer service untuk mendampingi lansia tersebut hingga proses pengisian selesai."
+      },
+      {
+        "id": "C",
+        "text": "Mendampingi lansia tersebut secara khusus di meja bantuan terpisah (helpdesk) untuk membimbingnya mengisi aplikasi hingga selesai tanpa mengganggu antrean utama."
+      },
+      {
+        "id": "D",
+        "text": "Meminta anggota keluarga lansia tersebut untuk datang ke kantor membantu pendaftaran aplikasi."
+      },
+      {
+        "id": "E",
+        "text": "Menjelaskan cara penggunaan aplikasi secara singkat dan memintanya mencoba kembali bersama keluarga di rumah."
+      }
+    ],
+    "answer": "C",
+    "scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi C (Skor 5) memberikan pelayanan yang berkeadilan, inklusif, serta efektif dengan mendampingi tanpa mengorbankan kelancaran antrean lain. Opsi B (Skor 4) juga baik dalam mendelegasikan tugas pelayanan khusus. Opsi A (Skor 3) cepat tetapi kurang mendidik dan mengurangi kerahasiaan data warga. Opsi D (Skor 2) merepotkan pengguna layanan. Opsi E (Skor 1) menunjukkan sikap yang memicu ketidakpuasan warga.",
+    "competency": "Pelayanan Publik",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Setelah Anda berhasil menyelesaikan dokumen perizinan seorang warga tepat waktu dan tanpa kendala, warga tersebut merasa sangat senang dan mencoba memberikan uang ucapan terima kasih sebagai bentuk apresiasi. Bagaimanakah sikap Anda?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menolak uang tersebut secara tegas dan memperlihatkan papan imbauan bebas gratifikasi yang terpasang di ruangan."
+      },
+      {
+        "id": "B",
+        "text": "Menolak pemberian uang tersebut dengan santun dan ramah, serta menjelaskan bahwa pelayanan yang memuaskan dan bebas biaya tambahan adalah komitmen penuh integritas ASN."
+      },
+      {
+        "id": "C",
+        "text": "Menerima uang tersebut agar tidak menyinggung perasaan warga, namun mengalihkannya ke kotak sumbangan panti asuhan."
+      },
+      {
+        "id": "D",
+        "text": "Menerima uang tersebut dan melaporkannya secara resmi kepada Unit Pengendalian Gratifikasi (UPG) instansi Anda."
+      },
+      {
+        "id": "E",
+        "text": "Menerima pemberian tersebut karena diberikan secara sukarela tanpa ada unsur paksaan atau janjikan apa pun."
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "explanation": "Opsi B (Skor 5) menolak gratifikasi secara tegas namun tetap menjaga kesantunan dan citra positif instansi. Opsi A (Skor 4) tegas tetapi kurang ramah. Opsi D (Skor 3) mengikuti mekanisme gratifikasi tetapi sebaiknya gratifikasi dalam bentuk uang tunai langsung ditolak sejak awal jika memungkinkan. Opsi C (Skor 2) melanggar asas transparansi. Opsi E (Skor 1) tindakan melanggar integritas ASN.",
+    "competency": "Pelayanan Publik",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Anda ditunjuk menjadi ketua tim proyek interdisipliner yang melibatkan pegawai dari berbagai divisi. Namun, dalam perjalanan proyek, tim mengalami kendala karena perbedaan standar kerja dan gaya komunikasi antar divisi yang memicu salah paham. Langkah utama yang Anda ambil adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menginisiasi forum diskusi terbuka untuk menyepakati standar komunikasi, target bersama, serta pembagian peran yang transparan dan adaptif."
+      },
+      {
+        "id": "B",
+        "text": "Mengusulkan penggunaan platform manajemen tugas digital terintegrasi yang wajib diakses seluruh anggota tim."
+      },
+      {
+        "id": "C",
+        "text": "Mencoba menyesuaikan gaya kepemimpinan Anda secara individual ke setiap perwakilan divisi."
+      },
+      {
+        "id": "D",
+        "text": "Melaporkan kendala komunikasi tersebut kepada atasan tertinggi agar diberikan arahan instruktif."
+      },
+      {
+        "id": "E",
+        "text": "Mengganti anggota tim yang paling keras kepala dan sulit menyesuaikan diri dengan pegawai lain."
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi A (Skor 5) mencerminkan kemampuan memfasilitasi sinergi, membangun pemahaman bersama, serta memimpin jejaring kerja secara inklusif. Opsi B (Skor 4) solusi teknis yang baik tetapi perlu diawali konsensus. Opsi C (Skor 3) bersifat personal namun kurang membangun kesatuan sistemik. Opsi D (Skor 2) menunjukkan ketergantungan pada pimpinan. Opsi E (Skor 1) merusak jejaring kerja dan kolaborasi.",
+    "competency": "Jejaring Kerja",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Instansi tempat Anda bekerja sedang menyusun laporan konsolidasi tahunan bekerja sama dengan lembaga mitra luar. Menjelang tenggat waktu, lembaga mitra terlambat mengirimkan data penting karena adanya masalah teknis internal mereka. Tindakan profesional Anda adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengerjakan bab laporan lain yang bisa diselesaikan terlebih dahulu sambil menunggu pengiriman data dari lembaga mitra."
+      },
+      {
+        "id": "B",
+        "text": "Menegur perwakilan lembaga mitra dengan tegas mengingat pentingnya ketepatan waktu sesuai perjanjian."
+      },
+      {
+        "id": "C",
+        "text": "Melaporkan keterlambatan tersebut kepada pimpinan Anda agar pimpinan dapat bersurat resmi ke pimpinan lembaga mitra."
+      },
+      {
+        "id": "D",
+        "text": "Proaktif menghubungi penanggung jawab teknis di lembaga mitra, menanyakan kendalanya, dan menawarkan bantuan/solusi alternatif agar data dapat segera diproses bersama."
+      },
+      {
+        "id": "E",
+        "text": "Membuat estimasi/proyeksi data sendiri untuk mengisi bagian yang kosong agar laporan selesai tepat waktu."
+      }
+    ],
+    "answer": "D",
+    "scores": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 5,
+      "E": 1
+    },
+    "explanation": "Opsi D (Skor 5) menunjukkan orientasi kemitraan yang tinggi, berinisiatif, dan solutif tanpa menyalahkan mitra. Opsi B (Skor 4) menjaga komitmen namun kurang solutif. Opsi A (Skor 3) pasif menunggu. Opsi C (Skor 2) birokratis dan memperlambat alur. Opsi E (Skor 1) menyalahi integritas penyusunan data.",
+    "competency": "Jejaring Kerja",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Anda ditugaskan dalam program penempatan daerah terpencil yang memiliki norma, kebiasaan, dan kearifan lokal yang sangat berbeda dari nilai budaya latar belakang Anda. Beberapa kebiasaan warga lokal berdampak pada kelambatan efisiensi pelaksanaan program kerja Anda. Sikap Anda adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghormati kebiasaan lokal tersebut, tetap menjaga sikap profesional, dan fokus menyelesaikan program kerja sesuai tenggat waktu yang ditentukan instansi."
+      },
+      {
+        "id": "B",
+        "text": "Aktif berinteraksi dan mendekati tokoh masyarakat lokal untuk mempelajari kearifan lokal mereka, lalu mengintegrasikan kebiasaan tersebut ke dalam pendekatan program kerja secara persuasif."
+      },
+      {
+        "id": "C",
+        "text": "Menjelaskan kepada masyarakat secara terbuka bahwa beberapa kebiasaan mereka kurang efisien dan perlu dirubah demi keberhasilan program."
+      },
+      {
+        "id": "D",
+        "text": "Mengikuti semua kegiatan dan kebiasaan warga lokal agar disukai, meskipun program kerja utama menjadi sedikit terhambat."
+      },
+      {
+        "id": "E",
+        "text": "Membatasi interaksi sosial di luar jam kerja untuk menghindari potensi konflik budaya dengan masyarakat setempat."
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi B (Skor 5) mencerminkan kepekaan sosial budaya yang sangat tinggi, mampu beradaptasi, dan mengintegrasikan kearifan lokal demi keberhasilan kinerja. Opsi A (Skor 4) profesional namun kurang melakukan pendekatan kultural. Opsi C (Skor 3) berpotensi memicu resistensi warga. Opsi D (Skor 2) mengorbankan tugas utama. Opsi E (Skor 1) menunjukkan ketidakmampuan beradaptasi.",
+    "competency": "Sosial Budaya",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Di unit kerja baru Anda, terdapat pegawai baru dari daerah terluar yang sering dikucilkan dan dibicarakan oleh beberapa senior karena gaya bahasa dan cara berkomunikasinya yang dinilai kurang sesuai dengan budaya kantor. Tindakan yang Anda lakukan adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menegur para senior di depan umum agar tidak diskriminatif terhadap pegawai baru tersebut."
+      },
+      {
+        "id": "B",
+        "text": "Mengajak pegawai baru tersebut berdiskusi secara pribadi untuk memberikan saran cara berkomunikasi yang lebih diterima di lingkungan kantor."
+      },
+      {
+        "id": "C",
+        "text": "Tetap bersikap netral dan profesional kepada siapa pun tanpa membeda-bedakan latar belakang rekan kerja."
+      },
+      {
+        "id": "D",
+        "text": "Melaporkan perlakuan para senior tersebut kepada Kepala Bagian Kepegawaian agar diambil tindakan disiplin."
+      },
+      {
+        "id": "E",
+        "text": "Merangkul pegawai baru tersebut, mengajaknya berkolaborasi dalam tugas tim, serta menciptakan lingkungan kerja yang inklusif dan saling menghargai."
+      }
+    ],
+    "answer": "E",
+    "scores": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    },
+    "explanation": "Opsi E (Skor 5) menunjukkan kepemimpinan inklusif, menghargai keberagaman, dan secara nyata menciptakan iklim kerja positif. Opsi B (Skor 4) membantu dengan memberi arahan pribadi. Opsi A (Skor 3) tujuannya baik tapi caranya berpotensi memicu perselisihan. Opsi C (Skor 2) pasif. Opsi D (Skor 1) terlalu eskalatif tanpa upaya merangkul terlebih dahulu.",
+    "competency": "Sosial Budaya",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Teknologi Informasi & Komunikasi",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Instansi Anda mewajibkan migrasi seluruh sistem kerja operasional ke platform digital berbasis awan (cloud) yang baru. Sebagian besar pegawai senior merasa kebingungan dan mengeluhkan kerumitan aplikasi tersebut. Tanggapan Anda terhadap situasi ini adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mempelajari fitur-fitur platform baru tersebut secara mandiri di luar jam kerja dan bersedia menjadi pendamping (mentor) bagi rekan kerja yang mengalami kesulitan."
+      },
+      {
+        "id": "B",
+        "text": "Mengikuti pelatihan digital yang diselenggarakan kantor dengan tekun dan menggunakannya sesuai instruksi pimpinan."
+      },
+      {
+        "id": "C",
+        "text": "Mengusulkan kepada pimpinan agar penggunaan aplikasi baru dilaksanakan secara bertahap sambil mempertahankan sistem manual."
+      },
+      {
+        "id": "D",
+        "text": "Mengerjakan tugas pribadi menggunakan platform baru, serta menyerahkan urusan pemahaman senior kepada tim IT."
+      },
+      {
+        "id": "E",
+        "text": "Menyampaikan keluhan senior kepada pihak pengembang aplikasi agar fitur aplikasi disederhanakan."
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi A (Skor 5) menunjukkan kemampuan adaptasi TIK yang tinggi, proaktif, dan berdampak positif bagi lingkungan kerja melalui peer learning. Opsi B (Skor 4) baik dan taat asas. Opsi C (Skor 3) cukup rasional tetapi memperlambat transformasi digital. Opsi D (Skor 2) kurang berjiwa kolaboratif. Opsi E (Skor 1) cenderung resisten terhadap perubahan.",
+    "competency": "Teknologi Informasi & Komunikasi",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Teknologi Informasi & Komunikasi",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Seorang staf di unit Anda secara tidak sengaja mengklik tautan tidak dikenal dalam surel (email) dan mengunduh berkas yang ternyata mengandung malware, yang kemudian mengunci beberapa dokumen penting tim. Langkah cepat yang paling tepat Anda lakukan adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menegur staf tersebut agar lebih berhati-hati dan menyuruhnya mencari perangkat lunak pemulih data di internet."
+      },
+      {
+        "id": "B",
+        "text": "Melaporkan kejadian tersebut kepada tim IT instansi untuk meminta bantuan teknis perbaikan dokumen."
+      },
+      {
+        "id": "C",
+        "text": "Segera memutus koneksi internet pada komputer terinfeksi untuk mencegah penyebaran malware ke jaringan kantor, lalu melaporkannya ke tim IT/Cyber Security dan atasan."
+      },
+      {
+        "id": "D",
+        "text": "Mengisolasi staf tersebut dan memintanya mengganti kerugian dokumen dengan cara mengetik ulang seluruh data."
+      },
+      {
+        "id": "E",
+        "text": "Mencoba mematikan dan menyalakan kembali komputer secara berulang untuk menghilangkan infeksi malware."
+      }
+    ],
+    "answer": "C",
+    "scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi C (Skor 5) menunjukkan pemahaman keamanan TIK (cyber security) yang tepat dengan tindakan isolasi mitigasi risiko tanggap darurat sebelum melapor. Opsi B (Skor 4) respons teknis yang benar namun kurang tindakan mitigasi awal. Opsi A (Skor 3) kurang aman dari sisi TIK. Opsi D (Skor 2) tidak menyelesaikan masalah teknis. Opsi E (Skor 1) tindakan yang dapat memperburuk kerusakan sistem TIK.",
+    "competency": "Teknologi Informasi & Komunikasi",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Teknologi Informasi & Komunikasi",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Anda menemukan bahwa proses entri data pelayanan masyarakat di instansi Anda masih dilakukan secara berulang di tiga aplikasi yang berbeda karena belum adanya integrasi sistem, sehingga membuang waktu operasional cukup banyak. Tindakan Anda adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengerjakan entri data tersebut dengan teliti dan penuh kesabaran sesuai dengan prosedur yang berlaku saat ini."
+      },
+      {
+        "id": "B",
+        "text": "Membuat analisis keterkaitan data dan menyusun usulan tertulis kepada pimpinan dan divisi TIK untuk membangun fitur integrasi API antar-aplikasi."
+      },
+      {
+        "id": "C",
+        "text": "Membuat templat/macro mandiri di komputer Anda untuk mempercepat proses penyalinan data antar aplikasi."
+      },
+      {
+        "id": "D",
+        "text": "Membagi tugas entri data aplikasi dengan rekan sejawat agar beban kerja berkurang."
+      },
+      {
+        "id": "E",
+        "text": "Mengeluhkan kendala kelambatan aplikasi tersebut pada forum rapat rutin tanpa memberikan draft rekomendasi teknis."
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi B (Skor 5) mencerminkan pemikiran strategis berbasis TIK, proaktif, dan berorientasi pada efisiensi organisasi berkelanjutan. Opsi C (Skor 4) inovatif di tingkat individu. Opsi A (Skor 3) taat aturan namun pasif. Opsi D (Skor 2) hanya membagi beban tanpa menyelesaikan kendala utama. Opsi E (Skor 1) mengeluh tanpa solusi.",
+    "competency": "Teknologi Informasi & Komunikasi",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Saat Anda sedang menyelesaikan tugas kedinasan yang sifatnya mendesak dan memiliki batas waktu (deadline) sore ini, atasan Anda meminta bantuan pribadi untuk mengurus keperluan keluarganya di luar kantor pada jam kerja. Bagaimanakah tindakan Anda?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menjelaskan dengan sopan dan jujur pertanggungjawaban tugas kedinasan mendesak yang sedang dikerjakan, serta menawarkan bantuan urusan pribadi tersebut setelah jam kerja selesai."
+      },
+      {
+        "id": "B",
+        "text": "Menetata ulang prioritas dengan meminta izin mengerjakan tugas kantor secara maksimal dulu, baru kemudian membantu urusan atasan jika ada sisa waktu."
+      },
+      {
+        "id": "C",
+        "text": "Meminta bantuan rekan kerja lain untuk mengurus keperluan pribadi atasan agar tugas Anda tidak terbengkalai."
+      },
+      {
+        "id": "D",
+        "text": "Mengerjakan urusan pribadi atasan terlebih dahulu karena rasa sungkan, lalu melanjutkan tugas kantor hingga lembur."
+      },
+      {
+        "id": "E",
+        "text": "Menolak perintah atasan secara langsung di depan umum karena menganggap instruksi tersebut melanggar aturan ASN."
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi A (Skor 5) mendahulukan kepentingan kedinasan dan etika jam kerja profesional secara santun serta memberikan win-win solution pribadi di luar jam kerja. Opsi B (Skor 4) cukup profesional namun masih membuka ruang penggunaan jam kerja untuk urusan pribadi. Opsi C (Skor 3) mengalihkan beban ke orang lain. Opsi D (Skor 2) mementingkan rasa sungkan dibanding tugas kedinasan. Opsi E (Skor 1) tidak menjaga etika berkomunikasi.",
+    "competency": "Profesionalisme",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Anda menemukan adanya kesalahan rekapitulasi data anggaran dalam laporan keuangan tim yang telah disetujui oleh pimpinan dan rencananya akan dipublikasikan esok hari. Kesalahan tersebut berdampak pada validitas laporan instansi. Tindakan Anda adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghubungi anggota tim penyusun laporan untuk mendiskusikan temuan kesalahan tersebut sebelum melapor."
+      },
+      {
+        "id": "B",
+        "text": "Melaporkan langsung temuan kesalahan tersebut kepada pimpinan dan meminta izin agar publikasi laporan ditunda."
+      },
+      {
+        "id": "C",
+        "text": "Memeriksa ulang seluruh perhitungan secara cermat, menyiapkan data koreksi beserta analisis dampaknya, lalu menyampaikan laporan revisi secara tertutup dan santun kepada pimpinan."
+      },
+      {
+        "id": "D",
+        "text": "Memperbaiki berkas digital secara langsung tanpa perlu memberitahu pimpinan agar tidak menimbulkan kegaduhan."
+      },
+      {
+        "id": "E",
+        "text": "Membiarkan dokumen tersebut terbit karena sudah ditandatangani pimpinan dan bukan Anda penyusun utamanya."
+      }
+    ],
+    "answer": "C",
+    "scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi C (Skor 5) mencerminkan profesionalisme tinggi: cermat, bertanggung jawab terhadap integritas data, serta menyampaikan koreksi lengkap beserta solusi kepada pimpinan dengan etis. Opsi B (Skor 4) baik tetapi kurang membawa solusi matang. Opsi A (Skor 3) memicu penundaan tindakan. Opsi D (Skor 2) menyalahi tata kelola administrasi. Opsi E (Skor 1) acuh dan tidak profesional.",
+    "competency": "Profesionalisme",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Anda dipindahtugaskan (mutasi) ke unit kerja baru yang bidang tugasnya sama sekali tidak sesuai dengan latar belakang keahlian akademik Anda. Tanggapan dan tindakan Anda dalam menghadapi penugasan ini adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menerima keputusan tersebut dan berupaya menjalankan tugas sesuai instruksi dasar pimpinan."
+      },
+      {
+        "id": "B",
+        "text": "Mengajukan permohonan peninjauan kembali atas keputusan mutasi tersebut kepada bagian kepegawaian."
+      },
+      {
+        "id": "C",
+        "text": "Menjalankan tugas baru sembari berkonsultasi secara intensif dengan rekan kerja terdahulu agar tidak salah langkah."
+      },
+      {
+        "id": "D",
+        "text": "Menerima tugas dengan antusias, proaktif mempelajari regulasi serta modul kerja baru, dan berdiskusi dengan senior agar dapat segera beradaptasi dan berkinerja maksimal."
+      },
+      {
+        "id": "E",
+        "text": "Bekerja ala kadarnya sampai mendapatkan kesempatan untuk pindah kembali ke unit yang sesuai."
+      }
+    ],
+    "answer": "D",
+    "scores": {
+      "A": 3,
+      "B": 2,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "explanation": "Opsi D (Skor 5) menunjukkan integritas, fleksibilitas, dan pembelajar berkelanjutan yang siap beradaptasi demi kepentingan organisasi. Opsi C (Skor 4) baik dengan mencari bimbingan. Opsi A (Skor 3) patuh tetapi kurang dorongan keunggulan. Opsi B (Skor 2) kurang fleksibel. Opsi E (Skor 1) menunjukkan demotivasi dan kinerja buruk.",
+    "competency": "Profesionalisme",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Anti-Radikalisme",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Dalam grup perpesanan resmi (WhatsApp) internal unit kerja Anda, seorang rekan menyebarkan tautan artikel dan narasi yang bermuatan ujaran kebencian berbasis SARA serta mengajak pegawai untuk mendiskreditkan ideologi negara. Bagaimana Anda merespons hal ini?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menyampaikan bantahan secara santun di dalam grup dengan melampirkan fakta dan dasar Pancasila yang benar."
+      },
+      {
+        "id": "B",
+        "text": "Menghubungi rekan tersebut secara pribadi (japri) untuk mengingatkan mengenai etika ASN dan meminta menarik pesan tersebut, serta melaporkannya ke pimpinan/unit Pengawas Internal jika tidak diindahkan."
+      },
+      {
+        "id": "C",
+        "text": "Mengingatkan di grup bahwa grup tersebut khusus untuk pembahasan kedinasan dan bukan untuk isu politik/SARA."
+      },
+      {
+        "id": "D",
+        "text": "Memilih untuk keluar dari grup perpesanan tersebut agar tidak terlibat dalam dinamika pembicaraan sensitif."
+      },
+      {
+        "id": "E",
+        "text": "Mengabaikan pesan tersebut karena menganggapnya sebagai hak kebebasan berpendapat pribadi."
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi B (Skor 5) menunjukkan sikap tegas membentengi ideologi negara dengan pendekatan terukur (persuasif terlebih dahulu, lalu eskalasi resmi jika membandel). Opsi A (Skor 4) berani namun bisa memicu konflik publik di grup. Opsi C (Skor 3) fokus pada fungsi grup. Opsi D (Skor 2) menghindar dari masalah. Opsi E (Skor 1) sikap pembiaran terhadap bahaya radikalisme.",
+    "competency": "Anti-Radikalisme",
+    "visualData": null
+  },
+  {
+    "category": "TKP",
+    "subcategory": "Anti-Radikalisme",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Anda mengamati bahwa beberapa pemuda di lingkungan tempat tinggal Anda mulai terpengaruh oleh paham radikal yang menolak kegiatan kemasyarakatan berbasis kebangsaan dan tertutup dari pergaulan warga sekitar. Sebagai seorang ASN, langkah yang paling tepat adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pendekatan persuasif dengan mengajak pemuda tersebut berdialog, mengusulkan kegiatan kemasyarakatan yang inklusif, serta berkoordinasi dengan pengurus RT/RW dan aparat setempat."
+      },
+      {
+        "id": "B",
+        "text": "Melaporkan indikasi penyebaran paham radikal tersebut langsung kepada pihak kepolisian/aparat keamanan setempat."
+      },
+      {
+        "id": "C",
+        "text": "Mengadakan kegiatan kajian kebangsaan di lingkungan rumah dengan mengundang penceramah netral."
+      },
+      {
+        "id": "D",
+        "text": "Menimbau warga sekitar agar mengawasi dan tidak mendekati kelompok pemuda tersebut."
+      },
+      {
+        "id": "E",
+        "text": "Membiarkan hal tersebut selama tidak mengganggu keamanan dan kenyamanan lingkungan keluarga Anda."
+      }
+    ],
+    "answer": "A",
+    "scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "explanation": "Opsi A (Skor 5) menerapkan peran ASN sebagai perekat bangsa melalui deteksi dini, kepekaan sosial, pendekatan humanis, serta kolaborasi dengan pemangku kewenangan lokal. Opsi B (Skor 4) tindakan responsif yang cepat. Opsi C (Skor 3) usaha baik namun belum tentu menjangkau sasaran pemuda tersebut. Opsi D (Skor 2) justru menciptakan alienasi/pengucilan. Opsi E (Skor 1) bentuk pembiaran terhadap radikalisme.",
+    "competency": "Anti-Radikalisme",
+    "visualData": null
+  }
+]

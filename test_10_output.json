@@ -1,0 +1,392 @@
+[
+  {
+    "category": "TIU",
+    "subcategory": "Perbandingan Kuantitatif",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "question": "Jika $x = 0,375 \\times 0,64$ dan $y = \\sqrt{0,0576}$, serta didefinisikan $P = x + y$ dan $Q = 0,50$, maka hubungan antara $P$ dan $Q$ yang benar adalah ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "P > Q"
+      },
+      {
+        "id": "B",
+        "text": "P < Q"
+      },
+      {
+        "id": "C",
+        "text": "P = Q"
+      },
+      {
+        "id": "D",
+        "text": "P = 2Q"
+      },
+      {
+        "id": "E",
+        "text": "Hubungan P dan Q tidak dapat ditentukan"
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Hitung nilai x:\nx = 0,375 x 0,64 = (3/8) x (64/100) = 3 x 0,08 = 0,24.\n\nHitung nilai y:\ny = sqrt(0,0576) = 0,24 (karena 0,24 x 0,24 = 0,0576).\n\nHitung nilai P:\nP = x + y = 0,24 + 0,24 = 0,48.\n\nBandingkan P dan Q:\nP = 0,48 dan Q = 0,50.\nSehingga P < Q.",
+    "competency": "Numerik"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Aritmatika Pecahan",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Seorang pengusaha membagikan keuntungan usahanya. Sebanyak 2/5 bagian dialokasikan untuk pengembangan modal usaha, 1/3 bagian untuk gaji karyawan, dan 3/8 dari sisa uang tersebut dialokasikan untuk dana sosial. Jika sisa uang terakhir milik pengusaha tersebut adalah Rp13.000.000,00, berapa total keuntungan usaha tersebut seluruhnya?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp65.000.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp72.000.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp78.000.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp84.000.000,00"
+      },
+      {
+        "id": "E",
+        "text": "Rp90.000.000,00"
+      }
+    ],
+    "answer": "C",
+    "scores": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Misalkan total keuntungan = T.\nBagian untuk modal + gaji = 2/5 + 1/3 = (6 + 5)/15 = 11/15 bagian.\nSisa pertama = 1 - 11/15 = 4/15 bagian.\n\nDana sosial = 3/8 x (4/15) = 1/10 bagian.\nSisa akhir = Sisa pertama - Dana sosial = 4/15 - 1/10 = (8 - 3)/30 = 5/30 = 1/6 bagian.\n\nDiketahui sisa akhir = Rp13.000.000,00.\n1/6 x T = Rp13.000.000,00\nT = 13.000.000 x 6 = Rp78.000.000,00.",
+    "competency": "Numerik"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Perbandingan Senilai",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "question": "Sebuah mesin produksi otomatis di pabrik dapat menghasilkan 180 unit barang dalam waktu 2 jam 15 menit. Jika mesin tersebut beroperasi secara stabil tanpa berhenti selama 3 jam 45 menit, berapakah jumlah barang yang dihasilkan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "270 unit"
+      },
+      {
+        "id": "B",
+        "text": "285 unit"
+      },
+      {
+        "id": "C",
+        "text": "300 unit"
+      },
+      {
+        "id": "D",
+        "text": "315 unit"
+      },
+      {
+        "id": "E",
+        "text": "330 unit"
+      }
+    ],
+    "answer": "C",
+    "scores": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Ubah satuan waktu ke menit:\n2 jam 15 menit = (2 x 60) + 15 = 135 menit.\n3 jam 45 menit = (3 x 60) + 45 = 225 menit.\n\nPerbandingan senilai:\n135 menit -> 180 unit\n225 menit -> x unit\n\nx = (225 / 135) x 180\nx = (5 / 3) x 180\nx = 300 unit.",
+    "competency": "Numerik"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Perbandingan Berbalik Nilai",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "question": "Persediaan makanan di sebuah asrama cukup untuk 60 orang siswa selama 24 hari. Setelah 6 hari berjalan, sebanyak 15 orang siswa dipindahkan ke asrama cabang. Berapa hari sisa persediaan makanan tersebut akan habis dimakan oleh siswa yang tersisa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 hari"
+      },
+      {
+        "id": "B",
+        "text": "22 hari"
+      },
+      {
+        "id": "C",
+        "text": "24 hari"
+      },
+      {
+        "id": "D",
+        "text": "26 hari"
+      },
+      {
+        "id": "E",
+        "text": "28 hari"
+      }
+    ],
+    "answer": "C",
+    "scores": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Sisa hari ideal = 24 - 6 = 18 hari untuk 60 siswa.\nTotal porsi tersisa = 60 orang x 18 hari = 1080 porsi-hari.\n\nJumlah siswa tersisa = 60 - 15 = 45 orang.\nWaktu habisnya porsi tersisa (H) = Total porsi tersisa / Jumlah siswa tersisa\nH = 1080 / 45 = 24 hari.",
+    "competency": "Numerik"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Pekerjaan dan Produktivitas",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Proyek pembangunan gedung ditargetkan selesai dalam waktu 30 hari oleh 12 orang pekerja. Setelah bekerja selama 10 hari, pekerjaan terhenti selama 4 hari akibat cuaca buruk. Agar proyek dapat selesai tepat waktu sesuai jadwal semula, berapa tambahan pekerja yang diperlukan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 orang"
+      },
+      {
+        "id": "B",
+        "text": "3 orang"
+      },
+      {
+        "id": "C",
+        "text": "4 orang"
+      },
+      {
+        "id": "D",
+        "text": "5 orang"
+      },
+      {
+        "id": "E",
+        "text": "6 orang"
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Total beban kerja = 30 hari x 12 pekerja = 360 man-days.\nKerja yang sudah dilakukan = 10 hari x 12 pekerja = 120 man-days.\nSisa beban kerja = 360 - 120 = 240 man-days.\n\nSisa waktu semula = 30 - 10 = 20 hari.\nKarena terhenti 4 hari, sisa waktu efektif = 20 - 4 = 16 hari.\n\nJumlah pekerja yang dibutuhkan (N) = 240 / 16 = 15 orang pekerja.\nTambahan pekerja = 15 - 12 = 3 orang pekerja.",
+    "competency": "Numerik"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Kecepatan Jarak Waktu",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "question": "Anton berangkat dari Kota A menuju Kota B pada pukul 07.15 dengan kecepatan rata-rata 50 km/jam. Pada pukul 07.45, Budi berangkat dari lokasi yang sama menuju Kota B melalui rute yang sama dengan kecepatan rata-rata 70 km/jam. Pada pukul berapa Budi akan menyusul Anton?",
+    "options": [
+      {
+        "id": "A",
+        "text": "08.45"
+      },
+      {
+        "id": "B",
+        "text": "09.00"
+      },
+      {
+        "id": "C",
+        "text": "09.15"
+      },
+      {
+        "id": "D",
+        "text": "09.30"
+      },
+      {
+        "id": "E",
+        "text": "09.45"
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Selisih waktu keberangkatan = 07.45 - 07.15 = 30 menit = 0,5 jam.\nSelisih jarak awal = Kecepatan Anton x Selisih waktu = 50 km/jam x 0,5 jam = 25 km.\n\nKecepatan relatif menyusul = v_Budi - v_Anton = 70 - 50 = 20 km/jam.\nWaktu menyusul (t) = Selisih jarak / Kecepatan relatif = 25 / 20 = 1,25 jam = 1 jam 15 menit.\n\nBudi menyusul Anton pada pukul = 07.45 + 1 jam 15 menit = 09.00.",
+    "competency": "Numerik"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Logika Rute dan Perjalanan",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Lima kota (P, Q, R, S, T) terhubung oleh sistem jalan dengan ketentuan sebagai berikut:\n- Jalan dua arah menghubungkan P dengan Q, serta R dengan S.\n- Jalan satu arah menghubungkan P ke R, Q ke S, S ke T, dan R ke T.\n- Hari ini, jalur antara Q dan S ditutup total karena perbaikan jalan.\nRute mana di bawah ini yang TIDAK BISA ditempuh oleh seseorang yang ingin bepergian dari Kota P menuju Kota T?",
+    "options": [
+      {
+        "id": "A",
+        "text": "P -> R -> T"
+      },
+      {
+        "id": "B",
+        "text": "P -> R -> S -> T"
+      },
+      {
+        "id": "C",
+        "text": "P -> Q -> P -> R -> T"
+      },
+      {
+        "id": "D",
+        "text": "P -> Q -> S -> T"
+      },
+      {
+        "id": "E",
+        "text": "P -> Q -> P -> R -> S -> T"
+      }
+    ],
+    "answer": "D",
+    "scores": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "explanation": "Analisislah setiap jalur berdasarkan aturan:\n- P -> R -> T : Valid (P->R satu arah, R->T satu arah).\n- P -> R -> S -> T : Valid (P->R satu arah, R<->S dua arah sehingga R->S valid, S->T satu arah).\n- P -> Q -> P -> R -> T : Valid (P<->Q dua arah, P->R satu arah, R->T satu arah).\n- P -> Q -> S -> T : TIDAK VALID karena jalur Q -> S sedang ditutup total.\n- P -> Q -> P -> R -> S -> T : Valid.",
+    "competency": "Penalaran Logis"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "question": "Perhatikan deret angka berikut:\n4, 7, 13, 25, 49, 97, ...\nAngka yang paling tepat untuk melengkapi deret tersebut adalah ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "145"
+      },
+      {
+        "id": "B",
+        "text": "169"
+      },
+      {
+        "id": "C",
+        "text": "185"
+      },
+      {
+        "id": "D",
+        "text": "193"
+      },
+      {
+        "id": "E",
+        "text": "201"
+      }
+    ],
+    "answer": "D",
+    "scores": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "explanation": "Pola deret dapat dilihat dari dua sudut pandang konsisten:\nPola 1: Operasi (x2 - 1)\n4 x 2 - 1 = 7\n7 x 2 - 1 = 13\n13 x 2 - 1 = 25\n25 x 2 - 1 = 49\n49 x 2 - 1 = 97\n97 x 2 - 1 = 193\n\nPola 2: Selisih antar suku (+3, +6, +12, +24, +48, +96)\n4 + 3 = 7\n7 + 6 = 13\n13 + 12 = 25\n25 + 24 = 49\n49 + 48 = 97\n97 + 96 = 193.",
+    "competency": "Numerik"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Analogi Verbal",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "question": "KERUSAKAN : REPARASI = PENYAKIT : ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obat"
+      },
+      {
+        "id": "B",
+        "text": "Pengobatan"
+      },
+      {
+        "id": "C",
+        "text": "Dokter"
+      },
+      {
+        "id": "D",
+        "text": "Rumah Sakit"
+      },
+      {
+        "id": "E",
+        "text": "Diagnosa"
+      }
+    ],
+    "answer": "B",
+    "scores": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "explanation": "Hubungan analogi: 'Kerusakan' diatasi/dipulihkan melalui proses 'Reparasi', sebagaimana 'Penyakit' diatasi/dipulihkan melalui proses 'Pengobatan'. (Bentuk hubungan: masalah dan tindakan pemulihannya).",
+    "competency": "Verbal"
+  },
+  {
+    "category": "TIU",
+    "subcategory": "Posisi Duduk / Logika Analitik",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "question": "Enam orang pejabat (A, B, C, D, E, dan F) duduk mengelilingi sebuah meja bundar untuk rapat terbatas. Syarat posisi duduk mereka adalah sebagai berikut:\n- A duduk tepat berseberangan dengan D.\n- B duduk di antara A dan C.\n- E tidak duduk tepat di sebelah D maupun C.\nJika B duduk tepat di sebelah kanan A, siapakah yang duduk tepat di sebelah kanan D?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A"
+      },
+      {
+        "id": "B",
+        "text": "C"
+      },
+      {
+        "id": "C",
+        "text": "E"
+      },
+      {
+        "id": "D",
+        "text": "F"
+      },
+      {
+        "id": "E",
+        "text": "B"
+      }
+    ],
+    "answer": "D",
+    "scores": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 5,
+      "E": 0
+    },
+    "explanation": "Misalkan 6 kursi diatur searah jarum jam: Posisi 1, 2, 3, 4, 5, 6.\n1. Tetapkan A di Posisi 1.\n2. Berseberangan dengan A adalah Posisi 4, maka D di Posisi 4.\n3. B di sebelah kanan A (searah jarum jam), maka B di Posisi 2.\n4. B di antara A dan C, maka C di Posisi 3.\n5. Posisi tersisa: 5 dan 6. Orang tersisa: E dan F.\n6. Syarat: E tidak boleh di sebelah D (Posisi 4) maupun C (Posisi 3). Tetangga Posisi 4 adalah 3 dan 5. Berarti E tidak boleh di Posisi 5. Maka E pasti di Posisi 6.\n7. Otomatis F menempati Posisi 5.\n\nUrutan melingkar searah jarum jam: 1:A, 2:B, 3:C, 4:D, 5:F, 6:E.\nSebelah kanan D (searah jarum jam setelah D pada Posisi 4) adalah Posisi 5, yaitu F.",
+    "competency": "Penalaran Logis"
+  }
+]
