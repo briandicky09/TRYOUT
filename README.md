@@ -1,125 +1,121 @@
-# Tryout Kedinasan 2026
+<div align="center">
 
-Simulasi ujian Seleksi Calon Pegawai Negeri Sipil (CPNS) 2026 dengan sistem otomatis berbasis **AI Gemini CLI**. Platform ini menghadirkan pengalaman tryout yang mendekati ujian asli dengan soal-soal yang di-generate secara real-time.
+<img src="public/favicon.svg" alt="Tryout Kedinasan Logo" width="84" />
 
-## 📋 Informasi Tryout
+<h3>Tryout Kedinasan 2026 — Simulasi Ujian CPNS/Kedinasan Otomatis Berbasis Gemini AI</h3>
 
-- **Total Soal**: 110 Soal
-- **Komposisi Soal**:
-  - **TKP (Tes Karakteristik Pribadi)**: Mengukur integritas, komitmen, dan dedikasi pada pelayanan publik
-  - **TWK (Tes Wawasan Kebangsaan)**: Menguji pemahaman tentang sejarah, nilai-nilai Pancasila, dan NKRI
-  - **TIU (Tes Intelegensi Umum)**: Mengukur kemampuan verbal, numerik, dan figural
-  - **Soal Sisanya**: Disesuaikan dengan kebutuhan dan perkembangan terkini
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Vite](https://img.shields.io/badge/Vite-8.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
+[![Google Gemini](https://img.shields.io/badge/Google_Gemini-%40google%2Fgenai-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev)
 
-## 🚀 Fitur Utama
+<p>
+  <a href="#fitur-utama">Fitur Utama</a> •
+  <a href="#alur-ujian">Alur Ujian</a> •
+  <a href="#tech-stack--struktur">Tech Stack</a> •
+  <a href="#cara-menjalankan">Cara Menjalankan</a>
+</p>
 
-- ✅ **Soal Auto-Generated**: Menggunakan Gemini CLI untuk generate soal secara otomatis
-- ✅ **Real-time Scoring**: Sistem penilaian instan dengan feedback detail
-- ✅ **Responsive Design**: Kompatibel dengan desktop, tablet, dan mobile
-- ✅ **Progress Tracking**: Pantau progress dan analisis kinerja Anda
-- ✅ **Interaktif & User-Friendly**: Antarmuka yang intuitif dan mudah digunakan
-
-## 🛠️ Tech Stack
-
-- **Frontend**: React + TypeScript + Vite
-- **AI Integration**: Google Gemini API (via Gemini CLI)
-- **Styling**: CSS + Tailwind CSS
-- **Build Tool**: Vite
-- **State Management**: React Hooks
-
-## 📊 Komposisi Bahasa
-
-- TypeScript: 74.8%
-- JavaScript: 19.3%
-- CSS: 5.5%
-- HTML: 0.4%
-
-## 🎯 Cara Menggunakan
-
-### Prerequisites
-- Node.js (v16 atau lebih tinggi)
-- npm atau yarn
-- Google Gemini API Key
-
-### Instalasi
-
-```bash
-# Clone repository
-git clone https://github.com/briandicky09/tryout-kedinasan-2026.git
-
-# Masuk ke directory
-cd tryout-kedinasan-2026
-
-# Install dependencies
-npm install
-```
-
-### Setup Gemini API
-
-1. Dapatkan API Key dari [Google AI Studio](https://makersuite.google.com/app/apikey)
-2. Buat file `.env` di root project:
-   ```env
-   VITE_GEMINI_API_KEY=your_api_key_here
-   ```
-
-### Development
-
-```bash
-# Jalankan dev server
-npm run dev
-
-# Server akan berjalan di http://localhost:5173
-```
-
-### Build untuk Production
-
-```bash
-# Build project
-npm run build
-
-# Preview build
-npm run preview
-```
-
-## 📖 Dokumentasi Fitur
-
-### Generate Soal
-Soal di-generate menggunakan Gemini CLI dengan prompt yang terstruktur untuk memastikan kualitas dan relevansi soal dengan standar CPNS.
-
-### Sistem Penilaian
-- Setiap soal bernilai poin yang sama
-- Skoring otomatis untuk jawaban yang benar
-- Analisis detail untuk setiap kategori (TKP, TWK, TIU)
-
-### Fitur Pembelajaran
-- Review soal yang dijawab salah
-- Penjelasan detail untuk setiap jawaban
-- Tips dan trik untuk meningkatkan skor
-
-## 🤝 Kontribusi
-
-Kami terbuka untuk kontribusi! Jika Anda ingin menambahkan fitur atau memperbaiki bug:
-
-1. Fork repository ini
-2. Buat branch fitur (`git checkout -b feature/AmazingFeature`)
-3. Commit perubahan (`git commit -m 'Add some AmazingFeature'`)
-4. Push ke branch (`git push origin feature/AmazingFeature`)
-5. Buat Pull Request
-
-## 📝 License
-
-Proyek ini dilisensikan di bawah MIT License - lihat file [LICENSE](LICENSE) untuk detailnya.
-
-## ⚠️ Disclaimer
-
-Tryout ini adalah simulasi dan tidak secara resmi berafiliasi dengan BKN atau lembaga pemerintah terkait. Soal-soal yang di-generate adalah untuk tujuan pembelajaran dan persiapan ujian semata.
-
-## 📞 Kontak & Support
-
-Jika ada pertanyaan atau saran, silakan hubungi melalui:
-- Issues: [GitHub Issues](https://github.com/briandicky09/tryout-kedinasan-2026/issues)
-- Discussions: [GitHub Discussions](https://github.com/briandicky09/tryout-kedinasan-2026/discussions)
+</div>
 
 ---
 
-**Selamat belajar dan semoga sukses dalam ujian CPNS 2026!** 🎓
+## Tentang Tryout Kedinasan 2026
+
+**Tryout Kedinasan 2026** adalah platform simulasi ujian Seleksi Calon Pegawai Negeri Sipil (CPNS / Sekolah Kedinasan) sebanyak **110 soal** dengan generator soal otomatis real-time menggunakan **Google Gemini API (`@google/genai`)**, rendering rumus matematika **KaTeX**, state management **Zustand**, dan analitik skor TWK, TIU, serta TKP.
+
+---
+
+## Fitur Utama
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Generator Soal AI &amp; Simulasi Ujian</h3>
+      <ul>
+        <li><b>Generate Soal Otomatis (110 Soal)</b>: Modul <code>ai.ts</code>, <code>blueprint.ts</code>, dan <code>questionValidator.ts</code> menghasilkan paket soal <b>TWK</b>, <b>TIU</b>, dan <b>TKP</b> yang terstruktur.</li>
+        <li><b>Render Soal Matematis (KaTeX)</b>: Komponen <code>MathRenderer.tsx</code> merender persamaan TIU numerik &amp; logika dengan rapi.</li>
+        <li><b>Antarmuka Ujian Lengkap</b>: Halaman <code>GenerateTryout</code>, <code>Tryout</code> (pengerjaan soal), serta timer &amp; navigasi responsif lintas perangkat.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Penilaian Real-Time &amp; Evaluasi</h3>
+      <ul>
+        <li><b>Penilaian Instan (<code>scoring.ts</code>)</b>: Hitung skor TWK, TIU, dan TKP langsung setelah selesai lengkap dengan ambang batas kelulusan.</li>
+        <li><b>Review &amp; Riwayat Tryout</b>: Halaman <code>Result</code>, <code>Review</code> (pembahasan jawaban), dan <code>History</code> untuk melacak perkembangan skor.</li>
+        <li><b>Zustand Store Persisten</b>: Penyimpanan progres &amp; riwayat pengerjaan secara responsif melalui <code>useTryoutStore.ts</code>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Alur Ujian
+
+```mermaid
+flowchart LR
+    A["Beranda & Dashboard\nPilih Mode Tryout"] --> B["GenerateTryout\nGemini API + Blueprint TWK/TIU/TKP"]
+    B --> C["Simulasi Tryout (110 Soal)\nKaTeX Math & State Zustand"]
+    C --> D["Real-Time Scoring\nHasil SKD & Riwayat (Result · History)"]
+    D --> E["Review Pembahasan\nAnalisis Jawaban"]
+```
+
+---
+
+## Tech Stack &amp; Struktur
+
+| Lapisan | Teknologi |
+| :--- | :--- |
+| **Framework &amp; Bahasa** | React `19.2` • TypeScript `~6.0` • Vite `^8.2` • React Router `v7` |
+| **AI &amp; Matematika** | `@google/genai` (`^2.17`) • `katex` + `react-katex` |
+| **State &amp; Styling** | `zustand` (`^5.0`) • Tailwind CSS `^4.3` • `lucide-react` • `clsx` + `tailwind-merge` |
+| **Linting** | `oxlint` (`.oxlintrc.json`) |
+
+<details>
+<summary><b>Struktur Direktori <code>src/</code></b></summary>
+
+```text
+TRYOUT/
+├── public/                      # favicon.svg & icons.svg
+├── src/
+│   ├── components/              # Layout, MathRenderer, ui/Button, ui/Card
+│   ├── pages/                   # Home, Dashboard, GenerateTryout, Tryout, Result, Review, History
+│   ├── services/                # ai.ts (Gemini) & blueprint.ts
+│   ├── store/useTryoutStore.ts  # State tryout & riwayat
+│   ├── utils/scoring.ts         # Kalkulasi skor TWK/TIU/TKP
+│   └── validators/              # questionValidator.ts
+├── package.json & vite.config.ts
+└── LICENSE                      # MIT License
+```
+
+</details>
+
+---
+
+## Cara Menjalankan
+
+```powershell
+git clone https://github.com/briandicky09/TRYOUT.git
+cd TRYOUT
+npm install
+```
+1. Dapatkan API Key dari [Google AI Studio](https://aistudio.google.com/app/apikey), lalu buat file `.env`:
+   ```env
+   VITE_GEMINI_API_KEY=your_api_key_here
+   ```
+2. Jalankan server pengembangan atau build produksi:
+```powershell
+npm run dev      # http://localhost:5173
+# Verifikasi kualitas & build:
+npm run lint
+npm run build
+```
+
+<div align="center">
+  <br />
+  <img src="public/favicon.svg" alt="Tryout Icon" width="40" />
+  <br />
+  <sub>Built with React 19, TypeScript &amp; Google Gemini — Tryout Kedinasan 2026</sub>
+</div>
