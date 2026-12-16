@@ -1,121 +1,132 @@
 <div align="center">
-
-<img src="public/favicon.svg" alt="Tryout Kedinasan Logo" width="84" />
-
-<h3>Tryout Kedinasan 2026 — Simulasi Ujian CPNS/Kedinasan Otomatis Berbasis Gemini AI</h3>
-
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![Vite](https://img.shields.io/badge/Vite-8.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
-[![Google Gemini](https://img.shields.io/badge/Google_Gemini-%40google%2Fgenai-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev)
-
-<p>
-  <a href="#fitur-utama">Fitur Utama</a> •
-  <a href="#alur-ujian">Alur Ujian</a> •
-  <a href="#tech-stack--struktur">Tech Stack</a> •
-  <a href="#cara-menjalankan">Cara Menjalankan</a>
-</p>
-
+  <img src="public/favicon.svg" alt="Tryout Kedinasan Logo" width="84" />
+  <h1>Tryout Kedinasan 2026</h1>
+  <p><strong>CPNS &amp; Sekolah Kedinasan Exam Simulation Platform Powered by Google Gemini</strong></p>
+  <p>
+    <a href="#project-overview">Overview</a> ·
+    <a href="#features">Features</a> ·
+    <a href="#tech-stack">Tech Stack</a> ·
+    <a href="#screenshots">Screenshots</a> ·
+    <a href="#installation">Installation</a> ·
+    <a href="#testing">Testing</a>
+  </p>
 </div>
 
 ---
 
-## Tentang Tryout Kedinasan 2026
+## Project Overview
 
-**Tryout Kedinasan 2026** adalah platform simulasi ujian Seleksi Calon Pegawai Negeri Sipil (CPNS / Sekolah Kedinasan) sebanyak **110 soal** dengan generator soal otomatis real-time menggunakan **Google Gemini API (`@google/genai`)**, rendering rumus matematika **KaTeX**, state management **Zustand**, dan analitik skor TWK, TIU, serta TKP.
-
----
-
-## Fitur Utama
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Generator Soal AI &amp; Simulasi Ujian</h3>
-      <ul>
-        <li><b>Generate Soal Otomatis (110 Soal)</b>: Modul <code>ai.ts</code>, <code>blueprint.ts</code>, dan <code>questionValidator.ts</code> menghasilkan paket soal <b>TWK</b>, <b>TIU</b>, dan <b>TKP</b> yang terstruktur.</li>
-        <li><b>Render Soal Matematis (KaTeX)</b>: Komponen <code>MathRenderer.tsx</code> merender persamaan TIU numerik &amp; logika dengan rapi.</li>
-        <li><b>Antarmuka Ujian Lengkap</b>: Halaman <code>GenerateTryout</code>, <code>Tryout</code> (pengerjaan soal), serta timer &amp; navigasi responsif lintas perangkat.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Penilaian Real-Time &amp; Evaluasi</h3>
-      <ul>
-        <li><b>Penilaian Instan (<code>scoring.ts</code>)</b>: Hitung skor TWK, TIU, dan TKP langsung setelah selesai lengkap dengan ambang batas kelulusan.</li>
-        <li><b>Review &amp; Riwayat Tryout</b>: Halaman <code>Result</code>, <code>Review</code> (pembahasan jawaban), dan <code>History</code> untuk melacak perkembangan skor.</li>
-        <li><b>Zustand Store Persisten</b>: Penyimpanan progres &amp; riwayat pengerjaan secara responsif melalui <code>useTryoutStore.ts</code>.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+**Tryout Kedinasan 2026** is a client-side exam simulation platform for Indonesian CPNS / Sekolah Kedinasan entrance tests (**110 SKD questions**: 30 TWK, 35 TIU, 45 TKP). Built with **React 19**, **TypeScript**, **Zustand**, and **KaTeX**, it generates fresh question sets dynamically via the **Google Gemini API (`@google/genai`)** with structured blueprint validation and instant scoring analytics.
 
 ---
 
-## Alur Ujian
+## Features
 
-```mermaid
-flowchart LR
-    A["Beranda & Dashboard\nPilih Mode Tryout"] --> B["GenerateTryout\nGemini API + Blueprint TWK/TIU/TKP"]
-    B --> C["Simulasi Tryout (110 Soal)\nKaTeX Math & State Zustand"]
-    C --> D["Real-Time Scoring\nHasil SKD & Riwayat (Result · History)"]
-    D --> E["Review Pembahasan\nAnalisis Jawaban"]
-```
+- **Dynamic AI Question Generation (`services/ai.ts` & `blueprint.ts`):** Generates 110-question SKD exam sessions across TWK, TIU, and TKP blueprints with schema validation (`validators/questionValidator.ts`).
+- **Mathematical Expression Rendering (`MathRenderer.tsx`):** Renders numeric, algebraic, and logic expressions cleanly using **KaTeX**.
+- **Interactive Exam & Review Workflow:** Full exam simulator (`/tryout`), detailed answer review (`/review/:id`), score breakdown (`/result/:id`), and persistent attempt history (`/history`) backed by **Zustand** (`useTryoutStore.ts`).
+- **Real-Time SKD Scoring (`utils/scoring.ts`):** Computes section scores for TWK, TIU, and TKP immediately upon completion.
 
 ---
 
-## Tech Stack &amp; Struktur
+## Tech Stack
 
-| Lapisan | Teknologi |
+| Layer | Technology |
 | :--- | :--- |
-| **Framework &amp; Bahasa** | React `19.2` • TypeScript `~6.0` • Vite `^8.2` • React Router `v7` |
-| **AI &amp; Matematika** | `@google/genai` (`^2.17`) • `katex` + `react-katex` |
-| **State &amp; Styling** | `zustand` (`^5.0`) • Tailwind CSS `^4.3` • `lucide-react` • `clsx` + `tailwind-merge` |
-| **Linting** | `oxlint` (`.oxlintrc.json`) |
-
-<details>
-<summary><b>Struktur Direktori <code>src/</code></b></summary>
-
-```text
-TRYOUT/
-├── public/                      # favicon.svg & icons.svg
-├── src/
-│   ├── components/              # Layout, MathRenderer, ui/Button, ui/Card
-│   ├── pages/                   # Home, Dashboard, GenerateTryout, Tryout, Result, Review, History
-│   ├── services/                # ai.ts (Gemini) & blueprint.ts
-│   ├── store/useTryoutStore.ts  # State tryout & riwayat
-│   ├── utils/scoring.ts         # Kalkulasi skor TWK/TIU/TKP
-│   └── validators/              # questionValidator.ts
-├── package.json & vite.config.ts
-└── LICENSE                      # MIT License
-```
-
-</details>
+| **Frontend & Language** | React `19.2` · TypeScript `~6.0` · Vite `^8.2` · React Router `v7` |
+| **AI & Math Rendering** | `@google/genai` (`^2.17`) · `katex` (`^0.18`) + `react-katex` |
+| **State & Styling** | `zustand` (`^5.0`) · Tailwind CSS `^4.3` · `lucide-react` · `clsx` + `tailwind-merge` |
+| **Linting & Build** | `oxlint` (`.oxlintrc.json`) · `tsc -b` |
 
 ---
 
-## Cara Menjalankan
+## Screenshots
+
+| Home Page (`/`) | Progress Dashboard (`/dashboard`) |
+| :---: | :---: |
+| ![Tryout Kedinasan Home](docs/screenshots/home.png) | ![Tryout Kedinasan Dashboard](docs/screenshots/dashboard.png) |
+
+---
+
+## Installation
+
+### Prerequisites
+
+- Node.js `20+` and npm
+- A Google Gemini API key from [Google AI Studio](https://aistudio.google.com/app/apikey)
+
+### Local Setup
 
 ```powershell
 git clone https://github.com/briandicky09/TRYOUT.git
 cd TRYOUT
 npm install
+cp .env.example .env
 ```
-1. Dapatkan API Key dari [Google AI Studio](https://aistudio.google.com/app/apikey), lalu buat file `.env`:
-   ```env
-   VITE_GEMINI_API_KEY=your_api_key_here
-   ```
-2. Jalankan server pengembangan atau build produksi:
+
+Add your Gemini API key to `.env`, then start the development server:
+
 ```powershell
-npm run dev      # http://localhost:5173
-# Verifikasi kualitas & build:
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+---
+
+## Environment Configuration
+
+Template provided in [`.env.example`](.env.example):
+
+| Variable | Description | Example |
+| :--- | :--- | :--- |
+| `VITE_AI_API_KEY` | Google Gemini API key read by `src/pages/GenerateTryout.tsx` (`import.meta.env.VITE_AI_API_KEY`) | `your_gemini_api_key_here` |
+
+---
+
+## Usage
+
+1. Open `/` or `/dashboard` and click **Mulai Try Out Baru** to trigger `/tryout/generate`.
+2. Complete the 110-question SKD simulation in `/tryout`.
+3. Inspect section scores on `/result/:id`, review explanations on `/review/:id`, and track previous sessions on `/history`.
+
+---
+
+## Testing
+
+```powershell
 npm run lint
 npm run build
 ```
 
-<div align="center">
-  <br />
-  <img src="public/favicon.svg" alt="Tryout Icon" width="40" />
-  <br />
-  <sub>Built with React 19, TypeScript &amp; Google Gemini — Tryout Kedinasan 2026</sub>
-</div>
+**Verified Locally in Audit Session:**
+- `npm run lint` (`oxlint`): `0` errors (`2` warnings across 23 files)
+- `npm run build` (`tsc -b && vite build`): passed (`1835` modules transformed, built in `3.96s`)
+
+---
+
+## Project Structure
+
+```text
+TRYOUT/
+├── docs/screenshots/           # Captured application screenshots
+├── public/                     # Static icons & favicon
+├── src/
+│   ├── components/             # Layout, MathRenderer & UI primitives
+│   ├── pages/                  # Home, Dashboard, GenerateTryout, Tryout, Result, Review, History
+│   ├── services/               # ai.ts (Gemini client) & blueprint.ts
+│   ├── store/useTryoutStore.ts # Zustand state & attempt persistence
+│   ├── utils/scoring.ts        # TWK/TIU/TKP scoring logic
+│   └── validators/             # questionValidator.ts
+├── .env.example
+├── package.json
+└── vite.config.ts
+```
+
+---
+
+## Author
+
+**Brian Dicky** — Informatics Student at UPN "Veteran" Jawa Timur  
+- GitHub: [github.com/briandicky09](https://github.com/briandicky09)  
+- LinkedIn: [linkedin.com/in/briandicky](https://www.linkedin.com/in/briandicky/)
