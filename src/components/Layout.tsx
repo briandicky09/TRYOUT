@@ -1,6 +1,6 @@
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { Home, LayoutDashboard, History, BookOpen } from 'lucide-react';
-import { cn } from './ui/Button';
+import { cn } from '../utils/cn';
 
 export function Layout() {
   const location = useLocation();

@@ -5,7 +5,7 @@ import { useTryoutStore } from '../store/useTryoutStore';
 import { Card } from '../components/ui/Card';
 import { Button } from '../components/ui/Button';
 import { MathRenderer } from '../components/MathRenderer';
-import { cn } from '../components/ui/Button';
+import { cn } from '../utils/cn';
 
 export function Review() {
   const { id } = useParams();
