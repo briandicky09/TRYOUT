@@ -3,7 +3,7 @@ import { CheckCircle2, XCircle, AlertCircle, Trophy, ArrowRight } from 'lucide-r
 import { useTryoutStore } from '../store/useTryoutStore';
 import { Card } from '../components/ui/Card';
 import { Button } from '../components/ui/Button';
-import { cn } from '../components/ui/Button';
+import { cn } from '../utils/cn';
 
 export function Result() {
   const { id } = useParams();

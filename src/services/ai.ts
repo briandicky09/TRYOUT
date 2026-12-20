@@ -77,7 +77,7 @@ PENTING:
     let parsed: any[];
     try {
       parsed = JSON.parse(textContent);
-    } catch (e) {
+    } catch {
       // Robust parsing in case the LLM incorrectly wraps JSON in markdown blocks despite responseMimeType
       const cleanJson = textContent.replace(/^```json/m, '').replace(/```$/m, '').trim();
       parsed = JSON.parse(cleanJson);
